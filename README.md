@@ -1,8 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0B3C5D,100:00E5C7&height=200&section=header&text=Jeevanandhan&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=Azure%20Data%20Engineer%20%7C%20Databricks%20%7C%20PySpark&descSize=18&descColor=00E5C7&descAlignY=62" alt="Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C5D,100:0E7C86&height=210&section=header&text=Jeevanandhan&fontSize=60&fontColor=FFFFFF&fontAlign=50&fontAlignY=36&stroke=0B3C5D&strokeWidth=1&desc=Azure%20Data%20Engineer%20%7C%20Databricks%20%7C%20PySpark&descSize=18&descColor=BDF5EE&descAlign=50&descAlignY=58" alt="Jeevanandhan - Azure Data Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5C7&center=true&vCenter=true&width=680&lines=Building+scalable+data+pipelines;Migrating+legacy+ETL+to+the+Lakehouse;Metadata-driven+ELT+on+Azure+Databricks;Turning+raw+data+into+reliable+insight" alt="Typing SVG"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=00E5C7&center=true&vCenter=true&width=680&lines=Building+scalable+data+pipelines;Migrating+legacy+ETL+to+the+Lakehouse;Metadata-driven+ELT+on+Azure+Databricks;Turning+raw+data+into+reliable+insight"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=0B5C66&center=true&vCenter=true&width=680&lines=Building+scalable+data+pipelines;Migrating+legacy+ETL+to+the+Lakehouse;Metadata-driven+ELT+on+Azure+Databricks;Turning+raw+data+into+reliable+insight"/>
+  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=0B5C66&center=true&vCenter=true&width=680&lines=Building+scalable+data+pipelines;Migrating+legacy+ETL+to+the+Lakehouse;Metadata-driven+ELT+on+Azure+Databricks;Turning+raw+data+into+reliable+insight"/>
+</picture>
 
 <br/>
 
@@ -127,8 +131,16 @@ Full-stack flight booking and management platform.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jeevanandhan66&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5C7&icon_color=7C5CFF&text_color=C9D1D9" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeevanandhan66&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5C7&text_color=C9D1D9" alt="Top Languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Jeevanandhan66&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5C7&icon_color=7C5CFF&text_color=C9D1D9"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Jeevanandhan66&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0B5C66&icon_color=6D4AE0&text_color=24292F"/>
+    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Jeevanandhan66&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0B5C66&icon_color=6D4AE0&text_color=24292F"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeevanandhan66&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5C7&text_color=C9D1D9"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeevanandhan66&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0B5C66&text_color=24292F"/>
+    <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeevanandhan66&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0B5C66&text_color=24292F"/>
+  </picture>
 </div>
 
 <br/>
